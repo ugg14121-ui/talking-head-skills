@@ -1,0 +1,4 @@
+interface:
+  display_name: "优志愿口播剪辑"
+  short_description: "去除重复、磕巴及长停顿，按样片复用蓝白字幕、入场动效、同步音效和真实素材补画面"
+  default_prompt: "用 $youzhiyuan-koubo-jianji 剪这条真人口播，删除无意重复、磕巴及0.5秒以上的拖沓停顿，按样片做字幕、入场动效和音效，联网补真实素材，交付 MP4 与可编辑工程。"
