@@ -27,6 +27,8 @@
 
 默认成片为 1080×1920、30 fps。需要本地中文语音识别工具、FFmpeg、Python 3、Node.js、HyperFrames 和 GSAP。详见[工程模板与数据格式](skills/wuxian-keneng-koubo/references/template.md)。
 
+无限可能成片必须包含真人全屏转右上圆窗、炭黑底图解、金色宋体重点标题和全程中英双语字幕。首次制作前检查 Node.js 22 或更新版本，并运行 `npx hyperframes doctor`。缺少依赖或字体时，按模板说明安装后复查。
+
 - [封面脚本](skills/wuxian-keneng-koubo/references/cover.md)使用 macOS Vision、Swift、Pillow 与 NumPy。其他系统可使用本地抠图和排版工具。
 - [音效提取脚本](skills/wuxian-keneng-koubo/references/audio.md)需 NumPy 和 SciPy，只适用于指定版本的参考片。无限可能技能包不含参考视频或原声音效。没有可用授权时，可选用自制或已获许可的音效。
 

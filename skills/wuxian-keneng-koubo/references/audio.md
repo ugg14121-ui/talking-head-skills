@@ -4,7 +4,7 @@
 
 ## 从《无限可能》取样
 
-随技能提供 [提取脚本](../scripts/extract_reference_sfx.py)。脚本以这一版《无限可能》的具体时间轴为输入。运行时指定约 112.3 秒的参考片。请自行提供有权使用的样片。技能包不含参考视频和原声。其他片源需要重新定位音效，不能直接使用下面的固定时间。它生成项目用 WAV，需本机 FFmpeg、NumPy 和 SciPy。
+随技能提供 [提取脚本](../scripts/extract_reference_sfx.py)。脚本以这一版《无限可能》的具体时间轴为输入。运行时指定约 112.3 秒、且有权使用的参考片。技能包不含参考视频或原声音效。使用者需提供可用样片，或在得到明确路径后使用本机文件。其他片源需要重新定位音效，不能直接使用下面的固定时间。它生成项目用 WAV，需本机 FFmpeg、NumPy 和 SciPy。
 
 ```bash
 python3 scripts/extract_reference_sfx.py "/path/to/无限可能.mp4" "/path/to/project/assets"

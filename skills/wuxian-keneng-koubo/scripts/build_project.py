@@ -144,6 +144,29 @@ def build(plan_path, output, gsap):
     captions = plan['captions']
     titles = plan.get('titles', [])
     scenes = plan.get('scenes', [])
+    if not captions:
+        raise ValueError('Add Chinese and English captions for the full narration')
+    for index, caption in enumerate(captions, 1):
+        if not isinstance(caption.get('zh'), str) or not caption['zh'].strip():
+            raise ValueError(f'captions[{index}].zh must contain Chinese text')
+        if not isinstance(caption.get('en'), str) or not caption['en'].strip():
+            raise ValueError(f'captions[{index}].en must contain its English translation')
+    if not titles:
+        raise ValueError('Add at least one gold serif emphasis title')
+    for index, title in enumerate(titles, 1):
+        if not isinstance(title.get('zh'), str) or not title['zh'].strip():
+            raise ValueError(f'titles[{index}].zh must contain title text')
+    if not scenes:
+        raise ValueError('Add a diagram scene so the speaker transitions into the circle window')
+    if scenes[0]['start'] < 2:
+        raise ValueError('The first diagram scene must begin at or after the 2-second full-screen opening')
+    diagram_scenes = [scene for scene in scenes if len(scene.get('nodes', [])) >= 2]
+    if not diagram_scenes:
+        raise ValueError('Add a diagram scene with at least two nodes on the charcoal background')
+    for scene_index, scene in enumerate(diagram_scenes, 1):
+        for node_index, node in enumerate(scene['nodes'], 1):
+            if not isinstance(node.get('label'), str) or not node['label'].strip():
+                raise ValueError(f'diagram {scene_index} node {node_index} needs a label')
     ordered_intervals(captions, duration, 'captions', 1 / 30)
     ordered_intervals(titles, duration, 'titles', .8)
     ordered_intervals(scenes, duration, 'scenes', 1.5)

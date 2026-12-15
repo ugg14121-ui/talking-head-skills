@@ -1,4 +1,4 @@
 interface:
   display_name: "无限可能口播剪辑"
-  short_description: "无限可能风格口播精剪、真人圆窗、双语字幕、参考音效和抖音封面"
-  default_prompt: "用 $wuxian-keneng-koubo 按《无限可能》的风格剪这段口播，交付成片、可编辑工程、双语字幕和抖音封面。"
+  short_description: "圆窗、炭黑图解、金色标题、双语字幕及抖音封面口播精剪"
+  default_prompt: "用 $wuxian-keneng-koubo 按《无限可能》的风格剪这段口播，保留圆窗、炭黑图解、金色标题和中英双语字幕，交付成片、可编辑工程和抖音封面。"

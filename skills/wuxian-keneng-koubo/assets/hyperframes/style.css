@@ -1,16 +1,16 @@
 @font-face {
   font-family: "Local CJK Sans";
-  src: local("PingFang SC Semibold"), local("Noto Sans CJK SC Medium"), local("Microsoft YaHei Bold");
+  src: local("Noto Sans CJK SC Medium"), local("Noto Sans SC"), local("PingFang SC Semibold"), local("Microsoft YaHei Bold");
   font-weight: 600 700;
 }
 @font-face {
   font-family: "Local CJK Serif";
-  src: local("Songti SC Black"), local("Noto Serif CJK SC Black"), local("SimSun");
+  src: local("Noto Serif CJK SC Black"), local("Noto Serif SC"), local("Songti SC Black"), local("SimSun");
   font-weight: 700 900;
 }
 @font-face {
   font-family: "Local Script";
-  src: local("Snell Roundhand"), local("Allura Regular");
+  src: local("Allura Regular"), local("Allura"), local("Snell Roundhand");
 }
 * { box-sizing: border-box; }
 html, body { width:1080px; height:1920px; overflow:hidden; margin:0; }
