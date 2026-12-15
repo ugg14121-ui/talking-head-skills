@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1080, initial-scale=1">
+<title>__TITLE__</title>
+<link rel="stylesheet" href="style.css">
+<script src="assets/gsap.min.js"></script>
+</head>
+<body>
+<main id="cut" data-composition-id="cut" data-start="0" data-width="1080" data-height="1920" data-fps="30" data-duration="__DURATION__">
+  <div class="background"></div>
+  __SCENES__
+  <video id="speaker" class="clip" src="__SPEAKER__" data-start="0" data-duration="__DURATION__" data-track-index="20" muted playsinline></video>
+  <div id="vignette"></div>
+  <div id="speaker-ring"></div>
+  __TITLES__
+  __CAPTIONS__
+  <audio id="voice" src="__VOICE__" data-start="0" data-duration="__DURATION__" data-track-index="50" data-volume="1"></audio>
+  __EFFECTS__
+</main>
+<script type="application/json" id="motion-settings">__SETTINGS__</script>
+<script src="motion.js"></script>
+</body>
+</html>

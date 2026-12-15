@@ -1,16 +1,33 @@
 # 口播剪辑
 
-适用于中文真人口播。技能包含精剪流程、蓝白字幕、章节条、音效和 HyperFrames 工程模板。
+在 Codex 里剪辑中文真人口播。选一套风格，安装后把原片和剪辑要求一起发给 Codex。
 
-- [浏览技能说明](skills/youzhiyuan-koubo-jianji/SKILL.md)
-- [下载原 ZIP](https://github.com/ugg14121-ui/talking-head-skills/raw/refs/heads/main/youzhiyuan-koubo-jianji.zip)
+| 技能 | 画面与交付 | 下载 |
+| --- | --- | --- |
+| [无限可能口播剪辑](skills/wuxian-keneng-koubo/SKILL.md) | 真人全屏与圆窗切换、炭黑图解、金色宋体重点词、中英双语字幕、3:4 抖音封面 | [无限可能 ZIP](https://github.com/ugg14121-ui/talking-head-skills/raw/refs/heads/main/wuxian-keneng-koubo.zip) |
+| [优志愿口播剪辑](skills/youzhiyuan-koubo-jianji/SKILL.md) | 口播精剪、蓝白字幕、章节条、音效和 HyperFrames 工程模板 | [优志愿 ZIP](https://github.com/ugg14121-ui/talking-head-skills/raw/refs/heads/main/youzhiyuan-koubo-jianji.zip) |
 
 ## 安装到 Codex
 
-在 Codex 对话里输入：
+把所需技能对应的那句话发给 Codex。
+
+**无限可能**
+
+> 用 $skill-installer 从 ugg14121-ui/talking-head-skills 安装 skills/wuxian-keneng-koubo。
+
+**优志愿**
 
 > 用 $skill-installer 从 ugg14121-ui/talking-head-skills 安装 skills/youzhiyuan-koubo-jianji。
 
-也可下载 ZIP 并解压，将包含 `SKILL.md` 的 `youzhiyuan-koubo-jianji` 文件夹复制到 `~/.codex/skills/`。新开 Codex 对话后，输入 `$youzhiyuan-koubo-jianji` 调用。
+也可以下载对应的 ZIP 并解压，把包含 `SKILL.md` 的整个技能文件夹复制到 `~/.codex/skills/`。重新启动 Codex 后，在新对话中附上原片并调用 `$wuxian-keneng-koubo` 或 `$youzhiyuan-koubo-jianji`。
 
-渲染所需工具和字体见[工程使用说明](skills/youzhiyuan-koubo-jianji/references/project.md)。
+## 无限可能使用示例
+
+> 用 $wuxian-keneng-koubo 剪这条口播，保留原速和原声，交付竖屏 MP4、可编辑工程、双语 SRT 和抖音封面。
+
+默认成片为 1080×1920、30 fps。需要本地中文语音识别工具、FFmpeg、Python 3、Node.js、HyperFrames 和 GSAP。详见[工程模板与数据格式](skills/wuxian-keneng-koubo/references/template.md)。
+
+- [封面脚本](skills/wuxian-keneng-koubo/references/cover.md)使用 macOS Vision、Swift、Pillow 与 NumPy。其他系统可使用本地抠图和排版工具。
+- [音效提取脚本](skills/wuxian-keneng-koubo/references/audio.md)需 NumPy 和 SciPy，只适用于指定版本的参考片。无限可能技能包不含参考视频或原声音效。没有可用授权时，可选用自制或已获许可的音效。
+
+优志愿的工具和字体要求见[优志愿工程说明](skills/youzhiyuan-koubo-jianji/references/project.md)。

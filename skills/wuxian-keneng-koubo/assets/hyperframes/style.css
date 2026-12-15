@@ -1,0 +1,57 @@
+@font-face {
+  font-family: "Local CJK Sans";
+  src: local("PingFang SC Semibold"), local("Noto Sans CJK SC Medium"), local("Microsoft YaHei Bold");
+  font-weight: 600 700;
+}
+@font-face {
+  font-family: "Local CJK Serif";
+  src: local("Songti SC Black"), local("Noto Serif CJK SC Black"), local("SimSun");
+  font-weight: 700 900;
+}
+@font-face {
+  font-family: "Local Script";
+  src: local("Snell Roundhand"), local("Allura Regular");
+}
+* { box-sizing: border-box; }
+html, body { width:1080px; height:1920px; overflow:hidden; margin:0; }
+#cut {
+  position:relative; width:1080px; height:1920px; overflow:hidden; isolation:isolate;
+  color:#fcf9f3; font-family:"Local CJK Sans", sans-serif;
+  --paper:#eee9db; --gold:#d5b675; --script:"Local Script", Georgia, cursive;
+  --serif:"Local CJK Serif", serif;
+}
+.background { position:absolute; inset:0; background:#111016 url("assets/charcoal.jpg") center / cover; }
+#speaker { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; transform-origin:0 0; z-index:20; }
+#vignette { position:absolute; inset:0; z-index:22; background:linear-gradient(#17121f94, transparent 34%, transparent 62%, #0c090e88); pointer-events:none; }
+#speaker-ring { position:absolute; width:308px; height:308px; top:326px; left:712px; border:4px solid #bca16e; border-radius:50%; box-shadow:0 13px 29px #0008; opacity:0; z-index:23; }
+.scene { position:absolute; inset:0; opacity:0; }
+.scene-heading { position:absolute; top:662px; left:82px; right:100px; color:var(--paper); font:800 74px/1 var(--serif); }
+.scene-heading small { display:block; margin-top:9px; color:var(--gold); font:italic 42px/1 var(--script); }
+.nodes { position:absolute; left:82px; right:82px; top:897px; display:flex; justify-content:center; align-items:center; gap:17px; }
+.node { position:relative; display:grid; place-content:center; min-width:180px; max-width:265px; min-height:101px; padding:16px 21px; text-align:center; color:#201d19; background:var(--paper); box-shadow:0 8px 26px #0007; font:800 47px/1.2 var(--serif); }
+.node small { color:#554536; font:italic 31px/1 var(--script); }
+.node img { width:100%; height:160px; object-fit:cover; margin-bottom:13px; border:3px solid #fffbf1; }
+.node:nth-of-type(odd) { rotate:-2deg; }
+.node:nth-of-type(even) { rotate:1deg; }
+.wire { flex:1; min-width:20px; height:2px; background:#ab9470; position:relative; transform-origin:left; }
+.wire::after { content:""; position:absolute; right:0; top:-4px; width:10px; height:10px; border-top:2px solid #c9ae83; border-right:2px solid #c9ae83; rotate:45deg; }
+.has-media .nodes { top:1250px; }
+.has-media .node img { height:58px; }
+.steps.has-media .nodes { top:1250px; display:flex; gap:16px; }
+.steps.has-media .node { margin-left:0; }
+.steps .nodes { top:815px; display:grid; justify-content:start; gap:24px; }
+.steps .node { margin-left:calc(var(--order) * 104px); }
+.steps .wire { display:none; }
+.media, .source-video { position:absolute; left:91px; top:808px; width:898px; height:381px; border:4px solid var(--paper); object-fit:contain; background:#151417; }
+.source-video { z-index:4; opacity:0; }
+.credit { position:absolute; right:92px; top:1198px; color:#d1c6b3; font:600 28px/1 "Local CJK Sans", sans-serif; }
+.headline { position:absolute; opacity:0; left:45px; right:45px; top:344px; text-align:center; z-index:26; }
+.headline.left { left:80px; right:410px; top:412px; text-align:left; }
+.headword { display:block; color:#ffefce; margin:0; font:900 var(--title-size, 148px)/1.05 var(--serif); white-space:nowrap; transform:scaleX(.83); }
+.headline.left .headword { transform-origin:left; }
+.headletter { display:inline-block; background:linear-gradient(#fffdf2,#ebcd89); background-clip:text; color:transparent; filter:drop-shadow(0 2px 3px #22170eca); }
+.cursive { display:block; margin-top:-12px; color:#f5cf81; font:italic var(--script-size, 62px)/1.08 var(--script); text-shadow:0 2px 5px #1e150b; }
+.caption { position:absolute; top:1443px; left:50%; transform:translateX(-50%); width:max-content; max-width:936px; padding:17px 24px 18px; background:#0a090c88; text-align:center; z-index:27; opacity:0; }
+.zh { font:650 var(--caption-size, 61px)/1.12 "Local CJK Sans", sans-serif; }
+.en { font:600 35px/1.14 Arial, sans-serif; margin-top:6px; }
+.zh, .en { color:white; text-shadow:2px 3px 2px #000; }
