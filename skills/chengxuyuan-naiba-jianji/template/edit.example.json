@@ -1,0 +1,28 @@
+{
+  "title": "黑金口播示例",
+  "chapters": [
+    {"at": 0.4, "end": 2.5, "title": "剪辑 Skill", "highlight": "Skill", "eyebrow": "让 AI 学会你的剪法"}
+  ],
+  "diagrams": [
+    {
+      "kind": "steps", "at": 3.0, "end": 7.0, "title": "从样片到模板",
+      "items": [
+        {"title": "选参考片", "text": "明确要复用的剪法", "at": 3.4},
+        {"title": "拆解风格", "text": "镜头、字幕和动效分别记录", "at": 4.65},
+        {"title": "用口播试剪", "text": "核对口播和画面落点", "at": 5.9, "state": "done"}
+      ]
+    }
+  ],
+  "progress": ["选样片", "拆风格", "试剪", "复核"],
+  "pips": [
+    {"at": 7.2, "end": 10.1, "title": "画中画测试", "step": 3, "file": "assets/sample.png"}
+  ],
+  "captions": [
+    {"at": 0.1, "end": 2.5, "text": "让 AI 学会你的剪法", "highlight": "你的剪法"},
+    {"at": 3.05, "end": 6.9, "text": "先选样片，再拆解风格", "highlight": "拆解风格"},
+    {"at": 7.2, "end": 10.1, "text": "把操作画面放进画中画"},
+    {"at": 10.4, "end": 11.9, "text": "用自己的素材试剪一段"}
+  ],
+  "follow": {"at": 10.4, "end": 12, "title": "示例账号", "text": "这里填写真实的关注理由"},
+  "effects": []
+}
